@@ -1,0 +1,79 @@
+{
+ "atg": "AppyTools Guardian website pages",
+ "format": 1,
+ "number": 1798554301,
+ "made": "2026-12-29T14:25:01+00:00",
+ "csp": "Header always set Content-Security-Policy \"default-src 'none'; style-src 'sha256-BAHLcX6PQWwwi3ehRexalTFwBcyy6gaBLL+T3LW/ZuU='; script-src 'sha256-5ybuFj5ooZnS+3INJkWQVAthEHZ3wcp5r9P96tMydnE='; connect-src https://api.appytools.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'\"",
+ "files": [
+  {
+   "path": ".well-known/security.txt",
+   "size": 168,
+   "sha256": "e1daf9273af8fd48168c004f982f93f2b62cbe10c2949130539ad4ffa2b96e9f"
+  },
+  {
+   "path": "404.html",
+   "size": 7550,
+   "sha256": "3146170ca204e1d8cdeb678440fca7baa601b166df1e5fa141370b1cf9b9016a"
+  },
+  {
+   "path": "accessibility/index.html",
+   "size": 10618,
+   "sha256": "f3948244d59b234120234a226f1729c6b70a4c8391fa93ef074408d9a47de324"
+  },
+  {
+   "path": "apple-touch-icon.png",
+   "size": 5754,
+   "sha256": "15608a1a662eb01ab98a38bdb3adf0bd28c73db5bc877ce40c5d03211f3f2317"
+  },
+  {
+   "path": "contact/index.html",
+   "size": 16157,
+   "sha256": "cfdd99c8b729d260423554c3c3da4cbddcf76473b7c667cad4141dc8a0b5e06e"
+  },
+  {
+   "path": "dmca-policy/index.html",
+   "size": 11737,
+   "sha256": "70a5b32ad77e1ca84727a637486af8c22437bf9af985af4b4afa712e97c5e5a4"
+  },
+  {
+   "path": "index.html",
+   "size": 7653,
+   "sha256": "465ecc5ca2fd54481b786d34ad99b5715d39d516e44fe7afd1b0943e69192b2d"
+  },
+  {
+   "path": "llms.txt",
+   "size": 994,
+   "sha256": "9c7e4053c8386218de5b4b96fd494244c903bc802e2c6bbfdc97d2f61d5c1950"
+  },
+  {
+   "path": "og.png",
+   "size": 53256,
+   "sha256": "c3d4e6a2606b096ff94875e125c36c86fceac7f87ccf85652561400c785a6a8c"
+  },
+  {
+   "path": "privacy-policy/index.html",
+   "size": 25884,
+   "sha256": "068c2ee0c258689085d5c15efe94f1ca3e6bf31c9cfcf59bf5ebce92feaf3239"
+  },
+  {
+   "path": "robots.txt",
+   "size": 661,
+   "sha256": "1b3a6b633f02ab87c6424da7c244993de12973828e9eaefe44ad92652b4df41e"
+  },
+  {
+   "path": "sitemap.xml",
+   "size": 710,
+   "sha256": "2dc41447e41ca82d6336cd40e59f6105554df467e42dc1f121a8f06d2c1c9296"
+  },
+  {
+   "path": "stats/index.html",
+   "size": 12042,
+   "sha256": "52d12c27cecd3b4ceddfb2e1d0974a4cee0ce6f608c26852ba12869b1cb37220"
+  },
+  {
+   "path": "terms-of-use/index.html",
+   "size": 16030,
+   "sha256": "a2e5a8327084c6ecdda372dcaf9a3e0d20f68440c42d98c6e310c9c171733b61"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# AppyTools Guardian
+
+> A private launch check for apps built with AI. It is not on general release yet.
+
+## Pages
+
+- [Privacy Policy](https://appytools.com/privacy-policy/): How AppyTools Guardian and appytools.com handle personal information.
+- [Terms of Use](https://appytools.com/terms-of-use/): The terms for using AppyTools Guardian and appytools.com.
+- [Copyright (DMCA) Policy](https://appytools.com/dmca-policy/): How to report copyright infringement to AppyTools, and what we do.
+- [Accessibility Statement](https://appytools.com/accessibility/): What AppyTools does so that everyone can use appytools.com and AppyTools Guardian, and how to report a barrier.
+- [Stats](https://appytools.com/stats/): How much AppyTools Guardian finds in apps it has never seen: its measured success rates, and the countries, states and provinces its local-law packs cover.
+- [Contact us](https://appytools.com/contact/): Write to AppyTools about your privacy, about copyright, or about anything else.

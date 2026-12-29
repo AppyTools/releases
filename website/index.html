@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>AppyTools Guardian – coming soon</title>
+<meta name="description" content="AppyTools Guardian: a private launch check for apps built with AI. Coming soon.">
+<link rel="canonical" href="https://appytools.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AppyTools Guardian">
+<meta property="og:title" content="AppyTools Guardian – coming soon">
+<meta property="og:description" content="AppyTools Guardian: a private launch check for apps built with AI. Coming soon.">
+<meta property="og:url" content="https://appytools.com/">
+<meta property="og:image" content="https://appytools.com/og.png">
+<meta property="og:image:alt" content="AppyTools Guardian">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20256%20256'%20%3E%3Cpath%20d='M128%2012%20L228%2070%20V186%20L128%20244%20L28%20186%20V70%20Z'%20fill='%2323264F'%20stroke='%23FFFFFF'%20stroke-width='9'%20stroke-linejoin='round'/%3E%3Cpath%20d='M128%2058%20L182%2078%20V124%20C182%20160%20159%20185%20128%20198%20C97%20185%2074%20160%2074%20124%20V78%20Z'%20fill='%23F2AE3D'/%3E%3Ccircle%20cx='128'%20cy='116'%20r='15'%20fill='%2323264F'/%3E%3Cpath%20d='M121%20122%20L114%20160%20H142%20L135%20122%20Z'%20fill='%2323264F'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://appytools.com/#organization","name":"AppyTools","url":"https://appytools.com/"},{"@type":"WebSite","@id":"https://appytools.com/#website","name":"AppyTools Guardian","url":"https://appytools.com/","description":"A private launch check for apps built with AI.","publisher":{"@id":"https://appytools.com/#organization"},"inLanguage":"en"}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#1E2147;color:#ECEDF8;
+ font:400 17px/1.6 Inter,"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:#F2AE3D;text-underline-offset:3px}
+a:hover{color:#FFD083}
+a:focus-visible{outline:3px solid #F2AE3D;outline-offset:3px;border-radius:4px}
+.cf{max-width:560px;margin:24px 0 0}
+.cf label{display:block;font-weight:600;color:#fff;margin:18px 0 6px}
+.cf input[type=text],.cf input[type=email],.cf select,.cf textarea{display:block;width:100%;font:inherit;color:#fff;background:#23264F;border:2px solid #7C81C4;border-radius:8px;padding:10px 12px}
+.cf textarea{min-height:170px;resize:vertical}
+.cf input:focus-visible,.cf select:focus-visible,.cf textarea:focus-visible,.cf button:focus-visible{outline:3px solid #F2AE3D;outline-offset:2px}
+.cf .tick{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:#ECEDF8;margin:14px 0 0}
+.cf .tick input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:#F2AE3D}
+.cf .hint{color:#BFC2EA;font-size:15px;margin:6px 0 0}
+.cf button{font:inherit;font-weight:700;color:#1E2147;background:#F2AE3D;border:0;border-radius:8px;padding:12px 26px;margin:22px 0 0;cursor:pointer}
+.cf button:hover{background:#FFD083}
+.cf button[disabled]{opacity:.6;cursor:default}
+.cf .leave{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#cfStatus{min-height:1.6em;margin:16px 0 0;font-weight:600;color:#fff}
+#cfStatus.bad{color:#FFD083}
+#cfDone:focus-visible{outline:3px solid #F2AE3D;outline-offset:6px;border-radius:4px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.2px}
+.brand svg{width:40px;height:40px;flex:none}
+header{padding:28px 24px 0}
+header .in,main .in,footer .in{max-width:760px;margin:0 auto}
+main{flex:1;padding:24px}
+footer{padding:28px 24px 36px;color:#BFC2EA;font-size:15px}
+footer .in{border-top:1px solid #343874;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero{flex:1;display:flex;align-items:center}
+.hero .in{width:100%;padding:8vh 0}
+.hero h1{margin:0 0 18px;font-size:clamp(40px,8vw,68px);line-height:1.05;letter-spacing:-1.2px;color:#fff}
+.hero p.lead{margin:0;font-size:clamp(19px,2.6vw,23px);color:#D5D7F2;max-width:30em}
+.doc h1{font-size:clamp(30px,5vw,40px);line-height:1.15;letter-spacing:-.6px;color:#fff;margin:28px 0 8px}
+.doc h2{font-size:22px;line-height:1.3;color:#fff;margin:40px 0 10px}
+.doc p,.doc li{max-width:68ch}
+.doc li{margin:6px 0}
+.doc strong{color:#fff}
+.doc .meta{color:#BFC2EA;font-size:15px;margin:0 0 6px}
+.doc .note{border-left:4px solid #F2AE3D;background:#23264F;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0 8px;color:#ECEDF8}
+.doctable{overflow-x:auto;margin:16px 0;border:1px solid #343874;border-radius:10px}
+.doctable:focus-visible{outline:3px solid #F2AE3D;outline-offset:2px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid #343874}
+th{background:#23264F;color:#fff}
+tr:last-child td{border-bottom:0}
+.doc h3{font-size:17px;line-height:1.4;color:#fff;margin:22px 0 6px}
+.doc h2.sec{margin-top:48px;padding-top:24px;border-top:1px solid #343874}
+.doc .small{color:#BFC2EA;font-size:15px;margin:10px 0 0}
+.doc .small a,.rows.top .n a{display:inline-block;padding:10px 0}
+.rows{display:flex;flex-direction:column;gap:2px;margin:0;padding:0;list-style:none}
+.rows .row{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;margin:0;max-width:none}
+.row .n{flex:0 0 290px;padding:6px 0}
+.row .bar{flex:1 1 180px;min-width:150px;height:14px}
+.row .v{flex:0 0 150px;color:#fff}
+.rows.top{gap:4px;margin-top:14px}
+.rows.top .n{flex-basis:210px;padding:0;font-weight:600}
+.rows.top .bar{flex-basis:200px;min-width:160px;height:16px}
+.rows.top .v{flex-basis:200px}
+.bar .t{fill:#343874}
+.bar .f{fill:#F2AE3D}
+.doc .jump{display:flex;flex-wrap:wrap;gap:0 24px;margin:6px 0 0}
+.doc .jump a{display:inline-block;padding:10px 0}
+.often{margin:0;padding:0;list-style:none}
+.often li{margin:14px 0 0;max-width:none}
+.often p{margin:0}
+.often .m{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;color:#BFC2EA;font-size:15px;margin:4px 0 0}
+.often .bar{flex:0 0 140px;height:8px}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M128 12 L228 70 V186 L128 244 L28 186 V70 Z" fill="#23264F" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/><path d="M128 58 L182 78 V124 C182 160 159 185 128 198 C97 185 74 160 74 124 V78 Z" fill="#F2AE3D"/><circle cx="128" cy="116" r="15" fill="#23264F"/><path d="M121 122 L114 160 H142 L135 122 Z" fill="#23264F"/></svg><span>AppyTools Guardian</span></a></div></header>
+<main class="hero"><div class="in">
+<h1>Coming soon</h1>
+<p class="lead">A private launch check for apps built with AI.</p>
+</div></main>
+<footer><div class="in"><nav aria-label="Legal and contact"><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/dmca-policy/">Copyright (DMCA) Policy</a><a href="/accessibility/">Accessibility</a><a href="/stats/">Stats</a><a href="/contact/">Contact us</a></nav><span>© 2026 AppyTools</span></div></footer>
+</body>
+</html>
