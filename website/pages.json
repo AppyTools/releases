@@ -1,8 +1,8 @@
 {
  "atg": "AppyTools Guardian website pages",
  "format": 1,
- "number": 1798892163,
- "made": "2027-01-02T12:16:03+00:00",
+ "number": 1798899461,
+ "made": "2027-01-02T14:17:41+00:00",
  "csp": "Header always set Content-Security-Policy \"default-src 'none'; style-src 'sha256-BAHLcX6PQWwwi3ehRexalTFwBcyy6gaBLL+T3LW/ZuU='; script-src 'sha256-5ybuFj5ooZnS+3INJkWQVAthEHZ3wcp5r9P96tMydnE='; connect-src https://api.appytools.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'\"",
  "files": [
   {
@@ -63,12 +63,12 @@
   {
    "path": "sitemap.xml",
    "size": 710,
-   "sha256": "b682266194bb26f854eae96d692236a5cbf3e0fc77228a02d251e4e79f89aba7"
+   "sha256": "e06acb4e57e57bc6a6bf94d45b907905eabc066d479bd78d969c1cbaeb11353e"
   },
   {
    "path": "stats/index.html",
    "size": 12040,
-   "sha256": "2bd075a29400b12c312bef9de2bdb54728e966846f246f957465216405fc8a00"
+   "sha256": "042f03b062768e3b78ed600c4f0820f4b2d1e67f54d743cff5c293f2b64ab01b"
   },
   {
    "path": "terms-of-use/index.html",
